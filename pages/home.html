@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARK 7 — Home</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- HOME PAGE: same content as index.html, useful if you prefer /pages/home.html -->
+  <div id="site-header"></div>
+
+  <main id="app">
+    <section class="hero">
+      <img src="https://picsum.photos/seed/ark7-hero/1200/1500" alt="">
+      <div class="container hero-content">
+        <span class="hero-eyebrow">ARK 7</span>
+        <h1 class="hero-heading">Faith. Purpose.<br>New Beginnings.</h1>
+        <p class="hero-body">A modern fashion and lifestyle label built on a deeper story.</p>
+        <div class="hero-actions">
+          <a href="shop.html" class="btn btn-primary-inverse">Shop Collection</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container story-grid">
+        <div>
+          <h2 class="font-display section-title">There's more beneath the surface.</h2>
+          <p class="text-secondary story-text">
+            Inspired by the story of the Ark and the recurring rhythm of seven in Genesis 7–8,
+            ARK 7 explores faith, purpose, resilience and new beginnings through contemporary design.
+          </p>
+        </div>
+        <div class="rhythm-bar" id="rhythm-bar"></div>
+      </div>
+    </section>
+
+    <section class="section section-topless">
+      <div class="container">
+        <h2 class="font-display section-title-small">Featured</h2>
+        <div class="product-grid" id="featured-products"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/app.js"></script>
+  <script>
+    renderSiteChrome();
+    renderFeaturedProducts();
+    renderRhythmBar();
+    updateCartBadge();
+  </script>
+</body>
+</html>

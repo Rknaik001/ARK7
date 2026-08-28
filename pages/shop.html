@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARK 7 — Shop</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- SHOP PAGE
+       Product data comes from js/data.js.
+       Filtering/sorting is handled by js/app.js. -->
+  <div id="site-header"></div>
+
+  <main class="container section">
+    <h1 class="font-display page-title">Shop</h1>
+
+    <div class="shop-toolbar">
+      <p class="text-secondary" id="result-count"></p>
+      <select class="sort-select" id="sort-select">
+        <option value="featured">Featured</option>
+        <option value="newest">Newest</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+      </select>
+    </div>
+
+    <div class="shop-layout">
+      <aside class="filters-desktop">
+        <div class="filter-group">
+          <h3>Category</h3>
+          <div id="category-filters"></div>
+        </div>
+      </aside>
+
+      <div class="product-grid" id="shop-products"></div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/app.js"></script>
+  <script>
+    renderSiteChrome();
+    initShopPage();
+    updateCartBadge();
+  </script>
+</body>
+</html>
